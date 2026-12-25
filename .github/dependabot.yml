@@ -7,8 +7,17 @@ updates:
       day: monday
     open-pull-requests-limit: 0
     groups:
-      security-updates:
+      security-patch:
         applies-to: security-updates
+        update-types:
+          - "patch"
+        patterns:
+          - "*"
+      security-minor-major:
+        applies-to: security-updates
+        update-types:
+          - "minor"
+          - "major"
         patterns:
           - "*"
   - package-ecosystem: github-actions
@@ -18,7 +27,16 @@ updates:
       day: monday
     open-pull-requests-limit: 0
     groups:
-      security-updates:
+      security-patch:
         applies-to: security-updates
+        update-types:
+          - "patch"
+        patterns:
+          - "*"
+      security-minor-major:
+        applies-to: security-updates
+        update-types:
+          - "minor"
+          - "major"
         patterns:
           - "*"
